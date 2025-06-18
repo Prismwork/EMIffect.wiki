@@ -27,3 +27,4 @@ For example, if we want to add the wither rose and the wither spawn egg (represe
   ]
 }
 ```
+This is also how EMIffect itself adds these stacks to the wither effect's info.
