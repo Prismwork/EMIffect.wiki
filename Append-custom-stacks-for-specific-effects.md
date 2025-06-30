@@ -3,7 +3,7 @@
 
 EMIffect provides a way for users and modders to append custom stacks for specific effects to fix the gaps where EMIffect cannot take all these compatibility issues into consideration.
 
-Currently, the mod append these stacks by parsing JSON files placed under `assets/[mod_id]/emiffect/extra_stacks` in **resource packs**. The basic structure of these files is pretty simple:
+Currently, the mod appends these stacks by parsing JSON files placed under `assets/[mod_id]/emiffect/extra_stacks` in **resource packs**. The basic structure of these files is pretty simple:
 ```jsonc
 {
   "id": "<effect_id>",
